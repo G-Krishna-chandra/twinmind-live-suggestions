@@ -284,7 +284,7 @@ export async function generateSuggestions(
       model: llm.model,
       messages: [{ role: 'user', content: prompt }],
       temperature: 0.7,
-      max_tokens: 600,
+      max_tokens: 2000,
       response_format: { type: 'json_object' },
     }),
   });
